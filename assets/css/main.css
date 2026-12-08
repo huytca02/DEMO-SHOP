@@ -73,6 +73,31 @@
     opacity: 1;
 }
 
+/*  */
+.header__qr {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 186px;
+    padding: 8px;
+    background-color: var(--white-color);
+    border-radius: 2px;
+}
+
+.header__qr-img {
+    width: 100%;
+}
+
+.header__qr-apps {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header__qr-download-img {
+    width: 100%;
+}
+
 .container {}
 
 .footer {}
