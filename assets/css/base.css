@@ -15,6 +15,18 @@ html {
     box-sizing: border-box;
 }
 
+.ml-10 {
+    margin-left: 10px;
+}
+
+.mr-10 {
+    margin-right: 10px;
+}
+
+.mt-10 {
+    margin-top: 10px;
+}
+
 .grid {
     width: 1200px;
     max-width: 100%;
@@ -28,4 +40,14 @@ html {
 .grid__row {
     display: flex;
     flex-wrap: wrap;
+}
+
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+    }
+
+    100% {
+        opacity: 1;
+    }
 }
