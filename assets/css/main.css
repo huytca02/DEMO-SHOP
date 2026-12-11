@@ -157,9 +157,19 @@
 
 .header__notify-item {}
 
+.header__notify-item:hover {
+    background-color: #f7f7f7;
+}
+
+.header__notify-item--viewed {
+    background-color: rgba(238, 75, 43, .08);
+}
+
 .header__notify-link {
+    width: 100%;
     display: flex;
-    text-decoration: none
+    text-decoration: none;
+    padding: 10px 0;
 }
 
 .header__notify-img {
@@ -189,6 +199,19 @@
 .header__notify-desc {
     display: block;
     margin: 0;
+}
+
+.header__notify-footer {
+    text-align: center;
+}
+
+.header__notify-footer-btn {
+    font-weight: 400;
+    font-size: 1.4rem;
+    text-transform: capitalize;
+    color: var(--text-color);
+    line-height: 40px;
+    text-decoration: none;
 }
 
 
