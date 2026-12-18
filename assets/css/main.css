@@ -253,11 +253,14 @@
 
 /* authen modal */
 .auth-form {
-    display: none;
     width: 500px;
     background-color: var(--white-color);
     border-radius: 5px;
     overflow: hidden;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    position: absolute;
 }
 
 .auth-form__container {
