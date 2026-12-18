@@ -4,6 +4,10 @@
     --text-color: #333;
     --primary-color: #fc5533;
     --border-color: #dbdbdb;
+
+    --header-height: 120px;
+    --navbar-height: 34px;
+    --header-with-search-height: calc(var(--header-height) - var(--navbar-height))
 }
 
 * {
@@ -82,6 +86,7 @@ html {
 
 /* modal */
 .modal {
+    display: none;
     position: fixed;
     top: 0;
     right: 0;
